@@ -1,0 +1,11 @@
+CREATE OR REPLACE FUNCTION get_city_with_min_population()
+RETURNS SETOF cities AS $$
+BEGIN
+  RETURN QUERY
+    SELECT * FROM cities
+    WHERE population = (SELECT MIN(population) FROM cities WHERE population IS NOT NULL)
+    LIMIT 1;
+END;
+$$ LANGUAGE plpgsql;
+
+SELECT get_city_with_min_population();
