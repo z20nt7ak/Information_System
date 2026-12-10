@@ -35,7 +35,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/cities</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/cities</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -109,7 +109,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/imports</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/imports</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -145,7 +145,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/cities/2206</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/cities/2206</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">DELETE</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -189,7 +189,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/cities/2207</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/cities/2207</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">PUT</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -233,7 +233,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/import</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/import</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
@@ -281,7 +281,7 @@
           <stringProp name="HTTPSampler.domain">localhost</stringProp>
           <stringProp name="HTTPSampler.port">8080</stringProp>
           <stringProp name="HTTPSampler.protocol">http</stringProp>
-          <stringProp name="HTTPSampler.path">/Information_System_Lab1-1.0-SNAPSHOT/api/cities</stringProp>
+          <stringProp name="HTTPSampler.path">/Information_System_Lab2_jpa-1.0-SNAPSHOT/api/cities</stringProp>
           <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
           <stringProp name="HTTPSampler.method">POST</stringProp>
           <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
