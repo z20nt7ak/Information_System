@@ -1,0 +1,107 @@
+.json-import-modal {
+  max-width: 700px;
+  padding: 20px;
+}
+
+.json-import-info {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #2196F3;
+  border-radius: 5px;
+  color: white;
+}
+
+.json-import-info p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.json-import-format {
+  font-family: monospace;
+  background-color: #f0f0f0;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  overflow-x: auto;
+  white-space: pre;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.json-import-example {
+  margin: 10px 0 5px 0;
+  font-size: 14px;
+}
+
+.json-import-note {
+  font-size: 11px !important;
+  color: white;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+.json-import-file-input {
+  margin: 20px 0;
+}
+
+.json-import-file-input input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border: 2px dashed #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.json-import-file-input input[type="file"]:hover {
+  border-color: #4CAF50;
+}
+
+.json-import-file-name {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.json-import-error {
+  margin: 15px 0;
+  padding: 12px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 5px;
+  font-weight: bold;
+  white-space: pre-line;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.json-import-error div {
+  margin: 4px 0;
+  font-weight: normal;
+}
+
+.json-import-error div:first-child {
+  font-weight: bold;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #c62828;
+}
+
+.json-import-success {
+  margin: 15px 0;
+  padding: 12px;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.json-import-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}

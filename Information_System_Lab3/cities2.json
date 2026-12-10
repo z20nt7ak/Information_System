@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Москва",
+    "coordinates": {
+      "x": 37.6173,
+      "y": 55.7558
+    },
+    "creationDate": "2024-01-15T10:30:00+03:00",
+    "area": 2511.0,
+    "population": 12615000,
+    "establishmentDate": "1147-04-04",
+    "capital": true,
+    "metersAboveSeaLevel": 156,
+    "timezone": 3,
+    "agglomeration": 17000.0,
+    "attractivenessRank": 21,
+    "climate": {
+      "climate": "STEPPE"
+    },
+    "governor": {
+      "passportId": 105,
+      "height": 1.75
+    }
+  },
+  {
+    "name": "Санкт-Петербург",
+    "coordinates": {
+      "x": 30.3159,
+      "y": 59.9343
+    },
+    "creationDate": "2024-01-15T11:00:00+03:00",
+    "area": 1439.0,
+    "population": 5383000,
+    "establishmentDate": "1703-05-27",
+    "capital": false,
+    "metersAboveSeaLevel": 3,
+    "timezone": 3,
+    "agglomeration": 6500.0,
+    "attractivenessRank": 22,
+    "climate": {
+      "climate": "OCEANIC"
+    },
+    "governor": {
+      "passportId": 111,
+      "height": 1.8
+    }
+  },
+  {
+    "name": "Новосибирск",
+    "coordinates": {
+      "x": 82.9346,
+      "y": 55.0084
+    },
+    "creationDate": "2024-01-15T12:00:00+07:00",
+    "area": 502.7,
+    "population": 1625000,
+    "establishmentDate": "1893-04-30",
+    "capital": false,
+    "metersAboveSeaLevel": 150,
+    "timezone": 7,
+    "agglomeration": 2100.0,
+    "attractivenessRank": 23,
+    "climate": {
+      "climate": "TUNDRA"
+    },
+    "governor": {
+      "passportId": 106,
+      "height": 1.7
+    }
+  },
+  {
+    "name": "Екатеринбург",
+    "coordinates": {
+      "x": 60.6122,
+      "y": 56.8431
+    },
+    "creationDate": "2024-01-15T13:00:00+05:00",
+    "area": 468.0,
+    "population": 1495000,
+    "establishmentDate": "1723-11-18",
+    "capital": false,
+    "metersAboveSeaLevel": 270,
+    "timezone": 5,
+    "agglomeration": 2200.0,
+    "attractivenessRank": 24,
+    "climate": {
+      "climate": "STEPPE"
+    },
+    "governor": {
+      "passportId": 108,
+      "height": 1.78
+    }
+  },
+  {
+    "name": "Казань",
+    "coordinates": {
+      "x": 49.1064,
+      "y": 55.8304
+    },
+    "creationDate": "2024-01-15T14:00:00+03:00",
+    "area": 425.3,
+    "population": 1257000,
+    "establishmentDate": "1005-01-01",
+    "capital": false,
+    "metersAboveSeaLevel": 116,
+    "timezone": 11,
+    "agglomeration": 1500.0,
+    "attractivenessRank": 33,
+    "climate": {
+      "climate": "OCEANIC"
+    },
+    "governor": {
+      "passportId": 117,
+      "height": 1.72
+    }
+  }
+]

@@ -1,0 +1,164 @@
+.import-history-modal {
+  max-width: 900px;
+  padding: 40px 50px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.import-history-modal h2 {
+  margin: 0 0 30px 0;
+  padding: 0;
+  text-align: center;
+  font-size: 28px;
+  color: #000;
+}
+
+.import-history-loading,
+.import-history-empty {
+  text-align: center;
+  padding: 60px 40px;
+  color: #666;
+  font-size: 16px;
+}
+
+.import-history-error {
+  margin: 0 0 25px 0;
+  padding: 16px 20px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 8px;
+  font-weight: bold;
+  border-left: 4px solid #c62828;
+}
+
+.import-history-table {
+  width: 100%;
+  border-collapse: separate;
+  border: 2px solid black;
+  margin: 30px 0;
+}
+
+.import-history-table th {
+  background-color: black;
+  border: 2px solid black;
+  font-size: 20px;
+  font-family: "Comic Sans MS";
+  font-weight: bold;
+  color: white;
+  padding: 12px 16px;
+}
+
+.import-history-table td {
+  background-color: #fffacd;
+  font-size: 20px;
+  font-family: "Comic Sans MS";
+  font-weight: bold;
+  color: black;
+  border: 2px solid black;
+  padding: 12px 16px;
+}
+
+.status-badge {
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-block;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.status-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.status-success {
+  background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%);
+  color: #1b5e20;
+  border: 1px solid #81c784;
+}
+
+.status-failed {
+  background: linear-gradient(135deg, #ffcdd2 0%, #ef9a9a 100%);
+  color: #b71c1c;
+  border: 1px solid #e57373;
+}
+
+.status-in-progress {
+  background: linear-gradient(135deg, #ffe0b2 0%, #ffcc80 100%);
+  color: #e65100;
+  border: 1px solid #ffb74d;
+}
+
+.status-pending {
+  background: linear-gradient(135deg, #bbdefb 0%, #90caf9 100%);
+  color: #0d47a1;
+  border: 1px solid #64b5f6;
+}
+
+.import-history-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 30px 0 20px 0;
+  padding: 20px 0;
+}
+
+.pagination-btn {
+  padding: 7px 18px;
+  margin: 0 2px;
+  background: #ffe600;
+  font-weight: bold;
+  border: 2px solid #ffd300;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: "Comic Sans MS";
+  font-size: 16px;
+}
+
+.pagination-btn:disabled {
+  background: #eee;
+  color: #aaa;
+  cursor: not-allowed;
+  border-color: #ddd;
+}
+
+.import-history-buttons {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 35px;
+  padding-top: 25px;
+}
+
+.download-btn {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+  color: white;
+  border: 2px solid #4caf50;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: "Comic Sans MS";
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.download-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #45a049 0%, #4caf50 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.download-btn:disabled {
+  background: #ccc;
+  border-color: #aaa;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  color: green;
+}
