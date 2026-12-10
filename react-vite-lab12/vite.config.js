@@ -9,7 +9,7 @@ export default defineConfig({
         changeOrigin: true,
         secure: false,
         rewrite: (path) =>
-            path.replace(/^\/app/, "/Information_System_Lab1-1.0-SNAPSHOT"),
+            path.replace(/^\/app/, "/Information_System_Lab3-1.0-SNAPSHOT"),
       },
     },
   },
