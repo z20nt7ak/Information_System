@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd"
+             version="3.0">
+    <persistence-unit name="Lab2" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <non-jta-data-source>java:/jdbc/DatabaseSql</non-jta-data-source>
+        <class>org.example.entity.City</class>
+        <class>org.example.entity.Coordinates</class>
+        <class>org.example.entity.Human</class>
+        <class>org.example.entity.Import</class>
+        <class>org.example.utility.ZonedDateTimeConverter</class>
+        <properties>
+            <property name="jakarta.persistence.schema-generation.database.action" value="none"/>
+            <property name="eclipselink.target-database" value="PostgreSQL"/>
+            <property name="eclipselink.jdbc.connection-policy" value="Isolated"/>
+            <property name="eclipselink.cache.shared.default" value="false"/>
+            <property name="eclipselink.target-server" value="WildFly"/>
+        </properties>
+    </persistence-unit>
+</persistence>
